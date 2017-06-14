@@ -10,6 +10,9 @@ Here's an equation:
 
 I used [this site](https://www.codecogs.com/latex/eqneditor.php) to create it and I selected "URL" from the dropdown at the bottom and added it as an image to this wiki page.
 
+## Your job as new wiki users
+Make a page or at least one edit somewhere to something so you can see how it works and what other pages look like.
+
 ## Current sections
 
 * [[Summer Design|summer-design]]
