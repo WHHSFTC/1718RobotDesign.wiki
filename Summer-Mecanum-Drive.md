@@ -4,6 +4,6 @@ After seeing that run successfully, we began research into the Mecanum version o
 
 Our Solution was to create a drivetrain that was almost identical to the Tilerunner (except made of wood in its first iteration) and simply move the motors to center and use chain to drive the wheels.
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/hrdX1"><a href="//imgur.com/hrdX1"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+<img src=http://nowiknow.com/wp-content/uploads/chicken-011.jpg>
 
 
