@@ -1,6 +1,6 @@
 The team spent a good deal of May and June speculating about what challenges could be a part of relic recovery, and one thing they were fairly sure would come up was hanging. The began by looking at designs from previous years (primarily RES-Q) and came up with a few noteworthy designs. The first involved a tape measure being driven by a wheel. Both the tape measure and the wheel were chained to motors, and the friction between the metal tape measure and wheel holds the bot up while it is hanging.
 
-<src img=https://i.ytimg.com/vi/z_jqcjL_-pI/maxresdefault.jpg>
+<img src=https://i.ytimg.com/vi/z_jqcjL_-pI/maxresdefault.jpg>
 
 The other idea the team had was to use a lift (such as linear slides) to hook on to whatever the bot was supposed to hang to, and then to pull the robot up with a worm gear, which improves torque massively while sacrificing speed. However hanging is most likely an end game scoring opportunity, and we decided that the worm gear would take too long to raise our bot in the 30-second end game period.
 
@@ -8,6 +8,6 @@ The final idea we had was to use only slides. The linear slides would extend up 
 
 After a few days of discussion, we settled on initially trying the tape measure design. We had two ideas about how to go about implementing this. The first was based off a video we saw from i2r robotics.
 
-<src img=http://i.imgur.com/WkzUQed.png>
+<img src=http://i.imgur.com/WkzUQed.png>
 
 Advantages of this design were that it was compact, and that the torque from the two motors drives both the tape measure as well as the drum. However, we did not have the double chain that was required on hand when we initially prototyped this design, which made us eventually choose the other design.
