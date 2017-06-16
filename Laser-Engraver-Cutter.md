@@ -1,5 +1,7 @@
 This article is about the operation of the laser cutter/engraver.
 
+
+**General**
 1. Make sure it is on. This requires you to turn the key in the on/off switch as well as release the emergency stop, which can be done by turning the red knob in the direction of the arrows.
 
 2. Turn on the chiller. It can be found on the ground by the laser.
@@ -18,7 +20,7 @@ First click Del all (pink) and Download current (orange).
 
 7. Hit start and let it go!
 
-A few troubleshooting tips:
+**Common Issues**
 
 Make sure the chiller is actually on.
 
