@@ -12,6 +12,7 @@ This article is about the operation of the laser cutter/engraver.
 
 5. Check Settings. Begin by setting your start point (found in green). If you select bottom left, the laser will begin where the laserhead is when you press start, and will cut up and to the left. Next adjust speed, power, and mode (found in purple). Increasing speed decreases cutting power, and increasing power increases cutting power. Finally make sure that mode is always set to cut, even if you are not trying to go all the way through the material. The only time it should be set to engrave is if you want to fill something in like the sidewalls of the robot.
 <img src=http://i.imgur.com/H8bFsOq.jpg>
+<img src=http://i.imgur.com/22ImeKw.png>
 
 6. Hit download (light blue) and a small window will pop up.
 <img src=http://i.imgur.com/ZbaYYla.jpg>
@@ -19,6 +20,13 @@ This article is about the operation of the laser cutter/engraver.
 First click Del all (pink) and Download current (orange).
 
 7. Hit start and let it go!
+
+**Cutting and Engraving**
+
+It is possible to cut and engrave one piece in one cut. 
+<img src=https://files.slack.com/files-pri/T5SN95QHK-F5V7TCB98/image.png>
+
+Here is an example. If you look in the top right you will the black is cut at speed 12 and power 80, and the magenta lines are being engraved at speed 20 power 60. You must change the color of the lines before you import it into LaserCut, otherwise it is impossible to only change the color of only certain lines and not the entire file.
 
 **Common Issues**
 
