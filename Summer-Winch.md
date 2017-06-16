@@ -16,5 +16,8 @@ Advantages of this design were that it was compact, and that the torque from the
 
 On the left is a very simple design in which the tape measure is powered by one motor and the drum (or roll) is powered by another motor. The other design has two motors chained together and to the roll, which is then seperately chained to two gears in order to ensure that the tape measure and the drum turn opposite directions in order to actually extend the tape measure. We decided that for our first attempt we would build the first design, because it was significantly simpler and we had concerns about the space required for the second design.
 
-<img src=https://files.slack.com/files-tmb/T5SN95QHK-F5V8LLDNY-766e8c5e8e/image_uploaded_from_ios_720.jpg>
+<img src=http://i.imgur.com/FnrKwWq.jpg>
+<img src=blob:http://imgur.com/b0925d5a-05a7-4140-88fd-fdfab0369e17>
+
+
 
