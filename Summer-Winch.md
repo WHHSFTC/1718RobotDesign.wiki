@@ -18,6 +18,7 @@ On the left is a very simple design in which the tape measure is powered by one 
 
 <img src=http://i.imgur.com/FnrKwWq.jpg>
 <img src=http://i.imgur.com/xaTyTK4.jpg>
+
 Some not to scale sketches of our first design
 
 We decided to use Andymark NeverRest 60:1 Motors geared 3:2 (16 tooth on motor to 24 tooth on drum/tape measure) to maximize the torque we would get, since speed was not as much of a concern. We initially planned on gearing it 4:2 but we were worried that the larger gear was too large and that it would run into the other gear on the drum. 
