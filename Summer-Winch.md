@@ -10,9 +10,9 @@ After a few days of discussion, we settled on initially trying the tape measure 
 
 <img src=http://i.imgur.com/WkzUQed.png>
 
-Advantages of this design were that it was compact, and that the torque from the two motors drives both the tape measure as well as the drum. However, we did not have the double chain that was required on hand when we initially prototyped this design, which led to the two designs below
+Advantages of this design were that it was compact, and that the torque from the two motors drives both the tape measure as well as the drum. However, we did not have the double chain that was required on hand when we initially prototyped this design, which led to the two designs below.
 
 <img src=http://i.imgur.com/83Evk2W.jpg>
 
-
+On the left is a very simple design in which the tape measure is powered by one motor and the drum (or roll) is powered by another motor. The other design has two motors chained together
 
