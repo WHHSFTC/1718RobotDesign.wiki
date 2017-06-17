@@ -27,7 +27,10 @@ We decided to use Andymark NeverRest 60:1 Motors geared 3:2 (16 tooth on motor t
 
 _A CAD of the design_
 
+
 <img src=http://i.imgur.com/1YojxeA.png>
+
+
 <img src=http://i.imgur.com/wENq12p.png>
 <img src=http://i.imgur.com/EI9ORwz.png>
 <img src=>
