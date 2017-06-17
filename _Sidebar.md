@@ -1,1 +1,1 @@
-_**This project was done before the wiki was launched, and it was also the first wiki article we wrote.**_
+_**This project was done before the wiki was launched, and it was also the first article we wrote.**_
