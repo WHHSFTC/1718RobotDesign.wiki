@@ -31,6 +31,18 @@ _A CAD of the design_
 <img src=http://i.imgur.com/1YojxeA.png>
 
 _Dimensions of the outside wall (in the first CAD it is that wall that is removed to see the mechanism)_
+
+
 <img src=http://i.imgur.com/wENq12p.png>
+
+_Dimensions of the inside wall (the wall that is visible in the first CAD)_
+
+
 <img src=http://i.imgur.com/EI9ORwz.png>
-<img src=>
+
+_Dimensions of the bottom panel and the top panel, the only holes are the ones we use to mount the motors)_
+
+
+<img src=http://i.imgur.com/EI9ORwz.png>
+
+_One final picture, showing the spacing of the inside of the mechanism_
