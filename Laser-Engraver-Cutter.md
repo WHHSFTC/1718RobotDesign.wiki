@@ -11,7 +11,7 @@ This article is about the operation of the laser cutter/engraver.
 4. Focus the laser. There is a diagram in the room engraved into a wood block that holds the focus squares. Pressing up will raise the bed, lowering the distance between the laser and the material, and hitting down will lower the bed increasing the distance between the bed and the material.
 
 5. Check Settings. Begin by setting your start point (found in green). If you select bottom left, the laser will begin where the laserhead is when you press start, and will cut up and to the left. Next adjust speed, power, and mode (found in purple). Increasing speed decreases cutting power, and increasing power increases cutting power. Finally make sure that mode is always set to cut, even if you are not trying to go all the way through the material. The only time it should be set to engrave is if you want to fill something in like the sidewalls of the robot. The last thing is to make sure it is set to always blow (it should be there automatically)
-<img src=http://i.imgur.com/H8bFsOq.jpg>
+![](http://i.imgur.com/H8bFsOq.jpg)
 <img src=http://i.imgur.com/22ImeKw.png>
 
 6. Hit download (light blue) and a small window will pop up.
