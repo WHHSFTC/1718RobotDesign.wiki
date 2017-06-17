@@ -24,7 +24,7 @@ First click Del all (pink) and Download current (orange).
 **Cutting and Engraving**
 
 It is possible to cut and engrave one piece in one cut. 
-<img src=https://files.slack.com/files-pri/T5SN95QHK-F5V7TCB98/image.png>
+<img src=http://i.imgur.com/OUnKpFZ.png>
 
 Here is an example. If you look in the top right you will the black is cut at speed 12 and power 80, and the magenta lines are being engraved at speed 20 power 60. You must change the color of the lines before you import it into LaserCut, otherwise it is impossible to only change the color of only certain lines and not the entire file.
 
