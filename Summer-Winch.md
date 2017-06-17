@@ -30,7 +30,7 @@ _A CAD of the design_
 
 <img src=http://i.imgur.com/1YojxeA.png>
 
-
+_Dimensions of the outside wall (in the first CAD it is that wall that is removed to see the mechanism)_
 <img src=http://i.imgur.com/wENq12p.png>
 <img src=http://i.imgur.com/EI9ORwz.png>
 <img src=>
