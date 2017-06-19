@@ -9,5 +9,19 @@ We begun the design process with the wheels. Because of the way that the mecanum
 
 _some entirely indecipherable whiteboard sketches_
 
-These sketches were later condensed into the diagram below
+These sketches were later condensed into the diagram below.
 <img src=http://i.imgur.com/gVmnpYV.jpg>
+
+We decided that the top left design would be the best to start for a number of reasons. First off, it is the most compact, leaving us plenty of room in the center of the bot for other mechanism and electronics. In addition, the motors that power the drivetrain generally have a great amount of stress, and mounting them through holes in the wood gave us an easy way to help support them so they dont bend. We initially planned on having the motor shaft sink into the wood so that it was supported on both sides and wouldn't bend, but we forgot to take that into account while deciding how far sideways the motors would be placed. 
+
+Next we made a CAD of our wooden walls so we had a better idea of what we were actually working with, which also gave us an easy way to cut out our wood on the CNC Router, leaving no room for Human error. 
+
+<img src=http://i.imgur.com/qKD0wOo.png>
+<img src=http://i.imgur.com/OdTz1XS.png>
+
+_An isometric view as well as the dimensions of the inside wall_
+
+<img src=http://i.imgur.com/E1F6rqC.png>
+<img src=http://i.imgur.com/2PVkLBL.png>
+
+_An isometric view as well as the dimensions of the outside wall_
