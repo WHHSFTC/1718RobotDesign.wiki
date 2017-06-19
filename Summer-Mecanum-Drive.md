@@ -8,3 +8,6 @@ We begun the design process with the wheels. Because of the way that the mecanum
 <img src=http://i.imgur.com/EXv1urq.jpg>
 
 _some entirely indecipherable whiteboard sketches_
+
+These sketches were later condensed into the diagram below
+<img src=blob:http://imgur.com/4fdcb10a-014c-43b2-ad58-3aaa10ba557a>
