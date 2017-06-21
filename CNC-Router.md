@@ -12,5 +12,18 @@ Steps 1-3 only have to be completed once.
 
 **4. Add Tool.** Next you will want to attach the tool you will us. Find a collet that fits the tool, place the tool in the collet, place the collet on the spindle, and place the collar over that. Then tighten the collar so it is "monkey tight, not gorilla tight." Additional information on tools can be found below.
 
-**5. Zero Router.** The final part of step two allowed the router to zero to its own zero point, but since the wood that is cut does not start at the routers zero point, you must set the zero point of the wood. Begin by moving the spindle over the wood, where you want the job to start. Then press "zero x" and "zero y." This tells the router that the point that it was at when you pressed zero x and zero y is the bottom left hand corner of the cut as it is in VCarve. Next you have to zero the y. Take the metal plate with an aux jack at the end and plug it into the female jack in the router itself (there is only one place where it will actually fit). Then either 1) place the bar on the bed if in VCarve you zeroed to the bottom) or 2)place the bar on top of the material if you zeroed to the top. Then press "Auto Tool Zero." If the machine hits the plate and does not immediately go back up be ready to press the large Red Reset button. However, if nothing goes wrong do not press anything or touch the router until it comes to a complete stop.
+**5. Zero Router.** The final part of step two allowed the router to zero to its own zero point, but since the wood that is cut does not start at the routers zero point, you must set the zero point of the wood. Begin by moving the spindle over the wood, where you want the job to start. Then press "zero x" and "zero y" (RED). This tells the router that the point that it was at when you pressed zero x and zero y is the bottom left hand corner of the cut as it is in VCarve. Next you have to zero the y. Take the metal plate with an aux jack at the end and plug it into the female jack in the router itself (there is only one place where it will actually fit). Then either 1) place the bar on the bed if in VCarve you zeroed to the bottom) or 2)place the bar on top of the material if you zeroed to the top. Then press "Auto Tool Zero."(GREEN) If the machine hits the plate and does not immediately go back up be ready to press the large Red Reset button. However, if nothing goes wrong do not press anything or touch the router until it comes to a complete stop.
 <img src=http://i.imgur.com/eek84p8.jpg>
+
+**6. Load G-Code.** Finally Load the G-Code for your cut and press "cycle start."
+
+
+**A FEW OTHER TIPS**
+
+Begin by drilling holes, the doing the cut-out with the mill. 
+Before you start cutting make sure the tool you are using is not bent. You can do this by placing it in the spindle and spinning it with your hands. 
+
+**TOOLS**
+End Mills- use and end mill for cutting edges and large holes (too large for a drill bit). When using and end mill it must be the same diameter as the one selected when creating toolpaths in VCarve.  Also the end mills are very expensive, so please treat it well.
+
+Drill Bits- To use a drill bit use the drill truck in the drawer. It works like any other drill truck. The find a collet that fits the truck and insert like any other tool. Because the truck is so heavy, it can only spin at 1200 rpm, so make sure to adjust that in VCarve.
