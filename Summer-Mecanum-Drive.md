@@ -25,3 +25,16 @@ _An isometric view as well as the dimensions of the inside wall_
 <img src=http://i.imgur.com/2PVkLBL.png>
 
 _An isometric view as well as the dimensions of the outside wall_
+
+
+<img src=http://i.imgur.com/BfsYeus.jpg>
+
+_A picture of one half of the drivetrain we built_
+
+
+<img src=http://i.imgur.com/iNfGlPP.jpg>
+
+_What the drivetrain would look like if we connected the two halves_
+
+
+At this point having built both halves of the drivetrain we decided that we had nothing more to learn from continuing this experiment. The wood was cut inaccurately making it hard to work with and we had already proven that the mecanum wheels worked from earlier tests. 
