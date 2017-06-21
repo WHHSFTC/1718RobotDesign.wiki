@@ -9,10 +9,8 @@ Summer Designs
 2. [Summer Mecanum Drive](https://github.com/WHHSFTC/1718RobotDesign/wiki/Summer-Mecanum-Drive)
 
 How-Tos
-
-     [Laser Engraver](https://github.com/WHHSFTC/1718RobotDesign/wiki/Laser-Engraver-Cutter)
-
-     [CNC Router](https://github.com/WHHSFTC/1718RobotDesign/wiki/CNC-Router)
+1. [Laser Engraver](https://github.com/WHHSFTC/1718RobotDesign/wiki/Laser-Engraver-Cutter)
+2. [CNC Router](https://github.com/WHHSFTC/1718RobotDesign/wiki/CNC-Router)
 
 Prototypes
 
