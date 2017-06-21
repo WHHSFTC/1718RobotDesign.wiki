@@ -14,8 +14,8 @@ How-Tos
 
 Prototypes
 
-    Still empty, come back later!
+Still empty, come back later!
 
 Our Current Robot
 
-    Still empty, come back later!
+Still empty, come back later!
