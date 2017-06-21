@@ -6,9 +6,9 @@ Welcome to our team wiki! Here you can find any information about our team and w
 
 Summer Designs
 
-     [Summer Winch](https://github.com/WHHSFTC/1718RobotDesign/wiki/Summer-Winch)
+[Summer Winch](https://github.com/WHHSFTC/1718RobotDesign/wiki/Summer-Winch)
 
-     [Summer Mecanum Drive](https://github.com/WHHSFTC/1718RobotDesign/wiki/Summer-Mecanum-Drive)
+[Summer Mecanum Drive](https://github.com/WHHSFTC/1718RobotDesign/wiki/Summer-Mecanum-Drive)
 
 How-Tos
 
