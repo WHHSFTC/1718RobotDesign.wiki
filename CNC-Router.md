@@ -24,6 +24,7 @@ Begin by drilling holes, the doing the cut-out with the mill.
 Before you start cutting make sure the tool you are using is not bent. You can do this by placing it in the spindle and spinning it with your hands. 
 
 **TOOLS**
+
 End Mills- use and end mill for cutting edges and large holes (too large for a drill bit). When using and end mill it must be the same diameter as the one selected when creating toolpaths in VCarve.  Also the end mills are very expensive, so please treat it well.
 
 Drill Bits- To use a drill bit use the drill truck in the drawer. It works like any other drill truck. The find a collet that fits the truck and insert like any other tool. Because the truck is so heavy, it can only spin at 1200 rpm, so make sure to adjust that in VCarve.
