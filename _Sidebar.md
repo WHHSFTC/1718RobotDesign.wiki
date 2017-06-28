@@ -1,8 +1,8 @@
 **AWARDS**
 
 **Ring it Up** 
-*Think Award - Dayton Regional 
-*Qualified - Ohio State Championship
+* Think Award - Dayton Regional 
+* Qualified - Ohio State Championship
 
 **Block Party**
 Connect Award - Cleveland Regional
