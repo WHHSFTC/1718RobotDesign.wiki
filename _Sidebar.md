@@ -30,6 +30,7 @@
 * 2nd Place Inspire - Ohio State Championship
 * Motivate Award - Ohio State Championship
 * Qualified - North Super Regional
+* Division Semi-Finalist - North Super Regional
 
 **Velocity Vortex**
 * Think Award - Dayton Regional
