@@ -23,7 +23,7 @@
 * Qualified - Indiana State Championship
 * Finalist Alliance Captain - Ohio State Championship
 * Winning Alliance First Pick - North Super Regional
-* Division Semi-Finalist - Franklin Division World Championships
+* World Championships - Franklin Division Semi-Finalist
 
 **RES-Q**
 * Winning Alliance First Pick - Newark Regional
